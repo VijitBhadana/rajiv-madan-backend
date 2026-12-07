@@ -10,9 +10,9 @@ services:
       - key: NODE_ENV
         value: production
       - key: CORS_ORIGINS
-        value: https://rajiv-madan-ruddy.vercel.app
+        value: https://www.rajivmadan.ca,https://rajivmadan.ca,https://rajiv-madan-ruddy.vercel.app
       - key: PUBLIC_SITE_URL
-        value: https://rajiv-madan-ruddy.vercel.app
+        value: https://www.rajivmadan.ca
       - key: JWT_SECRET
         generateValue: true
       - key: ADMIN_USERNAME
